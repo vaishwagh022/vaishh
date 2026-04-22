@@ -6,7 +6,7 @@ import img3 from './img/img3.jpeg';
 import img4 from './img/img4.jpeg';
 import img5 from './img/img5.jpeg';
 import img6 from './img/img6.jpeg';
-import audio from './img/tu jo mila.mp3';
+import audio from './img/tujo.mp3';
 function App() {
   const [currentSection, setCurrentSection] = useState(0);
   const [isPlaying, setIsPlaying] = useState(false);
